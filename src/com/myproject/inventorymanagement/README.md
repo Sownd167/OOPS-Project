@@ -2,7 +2,7 @@ INVENTORY MANAGEMENT SYSTEM
 
 Language used: JAVA
 1. This project focuses on Inventory Management to store, update, view and remove the stock details.
-2. The stocks are used using **HashMap** which has time complexity of O(n) -> worst case and O(1) -> best case.
+2. The stocks are stored in **HashMap** which has time complexity of O(n) -> worst case and O(1) -> best case.
 3. Basic OOP concepts Classes and objects are used, where we have separate classes for each functionality to reduce the dependency, also handled the exceptions using try-catch.
 4. The flow of the program is depicted below.
 
