@@ -30,8 +30,9 @@ bin/
 .DS_Store
 
 # IntelliJ IDEA files
+
 .idea/
 *.iml
-*.iws
-*.ipr
+out/
+target/
 
