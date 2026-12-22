@@ -1,9 +1,9 @@
-package com.myproject.inventorymanagement;
+package INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement;
 import java.util.InputMismatchException;
 import java.util.Scanner;
-import static com.myproject.inventorymanagement.AddingNewProduct.*;
-import static com.myproject.inventorymanagement.ProductStorage.*;
-import static com.myproject.inventorymanagement.ViewTheProduct.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.AddingNewProduct.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.ProductStorage.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.ViewTheProduct.*;
 
 public class Main {
     public static void main(String args[]){

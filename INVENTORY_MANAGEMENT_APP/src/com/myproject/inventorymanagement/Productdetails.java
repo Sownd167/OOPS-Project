@@ -1,4 +1,4 @@
-package com.myproject.inventorymanagement;
+package INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement;
 
 import java.math.BigDecimal; //we used this to avoid the discrepencies we face in double and float datatypes as they are not appreciated to use
 import java.time.LocalDate; //to store the date alone without time

@@ -1,12 +1,13 @@
-package com.myproject.inventorymanagement;
+package INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement;
+
 
 import java.time.LocalDate;
 import java.util.HashMap;
 import java.util.Map;
 
-import static com.myproject.inventorymanagement.ViewTheProduct.*;
-import static com.myproject.inventorymanagement.RemoveTheStock.*;
-import static com.myproject.inventorymanagement.UpdateTheStock.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.ViewTheProduct.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.RemoveTheStock.*;
+import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.UpdateTheStock.*;
 
 public class ProductStorage {
       /*creating a HASHMAP (key-value) pair

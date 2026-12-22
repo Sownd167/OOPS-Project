@@ -1,4 +1,4 @@
-package com.myproject.inventorymanagement;
+package INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement;
 
 import java.util.Map;
 import java.util.Scanner;
