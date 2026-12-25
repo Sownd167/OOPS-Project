@@ -7,7 +7,7 @@ import java.util.InputMismatchException;
 import java.util.Map;
 import java.util.Scanner;
 
-import static INVENTORY_MANAGEMENT_APP.src.com.myproject.inventorymanagement.AddingNewProduct.dateparse;
+import static com.myproject.inventorymanagement.AddingNewProduct.dateparse;
 
 public class UpdateTheStock {
     private static Scanner sc = new Scanner(System.in);
