@@ -4,7 +4,12 @@
  1. JAVA 
  2. Object-Oriented Programming concepts in JAVA
  3. Java Database Connectivity
- 4. MySQL 
+ 4. MySQL
+- Table details :
+  1. Credentials - store the user's credentials
+  2. Customerdata - stores the personal details of the customer
+  3. Bankdata - stores the details of the Bank
+  4. Accountdata - stores the Account details
 - The details of each class is as follows:
    + **Customer.java**: This class holds the personal details of the User (Customer).
    + **Bank.java**: The details of the Bank is present in this Class.
