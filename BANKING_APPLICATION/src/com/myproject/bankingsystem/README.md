@@ -15,3 +15,14 @@
    + **Bank.java**: The details of the Bank is present in this Class.
    + **AccountDetails.java**: This class holds the Account details of each User (Customer).
    + **Main.java**: This class is the entry point of the system which will be showing the interface to get the user input and connect our system with the Database using Java Database Connectivity.
+
+
+## Argon2 Hashing Algorithm ##
+### Password is stored in Hash form and they are secured as Argon2 Hashing Algorithm is used ###
+The following jar files are downloaded and added in the class path
+1. argon2-jvm-2.12.jar (Contains the native C binaries for Windows, Linux, and macOS)
+2. argon2-jvm-nolibs-2.12.jar (Contains the core Java wrapper classes)
+3. jna-5.19.1.jar (Java Native Access, required at runtime to bridge Java and the C binaries)
+
+So the flow will be,
+**Call a method which is present in argon2-jvm-nolibs -> Java Native Access will produce a bridge -> Call that respective C implementation of that method present in argon2-jvm**
