@@ -6,16 +6,16 @@ public class Customer {
     //class variables
     private final String userName;
     private String password;
-    private int mobileNum;
+    private String mobileNum;
     private String email;
-    private final int idNum;
+    private final String idNum;
     private String residentialAddress;
     final String gender;
     private final String customerId;
     final LocalDate dateOfBirth;
 
     //constructor for initializing the final variables and later it wont be changed while non-final variables will also be here we can change through setter
-    public Customer(String userName,int mobileNum,String email,int idNum,String residentialAddress, String password,
+    public Customer(String userName,String mobileNum,String email,String idNum,String residentialAddress, String password,
                     String gender, String customerId,LocalDate dateOfBirth){
             this.userName = userName;
             this.idNum = idNum;
@@ -31,9 +31,9 @@ public class Customer {
 
     //Getters
     public String getUserName(){return this.userName;}
-    public int getMobileNum(){return this.mobileNum;}
+    public String getMobileNum(){return this.mobileNum;}
     public String getEmail() { return this.email;}
-    public int getIdNum() { return this.idNum;}
+    public String getIdNum() { return this.idNum;}
     public String getResidentialAddress() {return this.residentialAddress;}
 
     public String getGender() { return this.gender;}
@@ -45,7 +45,7 @@ public class Customer {
     public String getPassword() {return this.password;}
 
     //Setters only for Non-final fields
-    public void setMobileNum(int mobileNum){this.mobileNum = mobileNum;}
+    public void setMobileNum(String mobileNum){this.mobileNum = mobileNum;}
     public void setEmail(String email) {this.email = email;}
     public void setResidentialAddress(String residentialAddress){ this.residentialAddress = residentialAddress;}
     public void setPassword(String password) {this.password = password;}
