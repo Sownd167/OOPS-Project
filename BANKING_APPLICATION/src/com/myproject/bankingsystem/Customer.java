@@ -40,7 +40,7 @@ public class Customer {
 
     public String getCustomerId() {return this.customerId;}
 
-    public LocalDate getDateOfBirth() {return this.dateOfBirth;}
+    public String getDateOfBirth() {return this.dateOfBirth.toString();}
 
     public String getPassword() {return this.password;}
 
