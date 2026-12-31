@@ -15,7 +15,8 @@
    + **Bank.java**: The details of the Bank is present in this Class.
    + **AccountDetails.java**: This class holds the Account details of each User (Customer).
    + **Main.java**: This class is the entry point of the system which will be showing the interface to get the user input and connect our system with the Database using Java Database Connectivity.
-
+   + **DatabaseConnectivity.java**: In this class we connect our Application to MySQL Database using Java Database Connectivity
+   + **LoginFunctionality.java**: The Signup for new users and login for the existing users is handled in this class.
 
 ## Argon2 Hashing Algorithm ##
 ### Password is stored in Hash form and they are secured as Argon2 Hashing Algorithm is used ###
